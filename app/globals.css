@@ -56,3 +56,11 @@ svg.logo {
 .intro-text p:not(.tagline) {
   @apply mt-4 text-body;
 }
+
+/* button styles */
+.btn {
+  @apply inline-flex items-center justify-center px-5 py-2.5 rounded-lg font-semibold transition-all duration-200;
+  @apply bg-gradient-to-r from-primary to-secondary text-white shadow-lg shadow-primary/30;
+  @apply hover:shadow-xl hover:shadow-secondary/40 hover:scale-105 hover:-translate-y-0.5;
+  @apply active:scale-95 active:translate-y-0;
+}
