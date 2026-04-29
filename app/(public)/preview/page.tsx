@@ -1,6 +1,7 @@
 // preview page for newly created UI components
 
 import Skeleton, { SkeletonCard } from "@/components/Skeleton"
+import UserAvatar from "@/components/UserAvatar"
 import styles from "./PreviewPage.module.css"
 
 export default function PreviewPage() {
@@ -36,6 +37,28 @@ export default function PreviewPage() {
           <div>
             <Skeleton variant="thumbnail" />
             <span>thumbnail</span>
+          </div>
+        </div>
+      </section>
+
+      <section className={styles.section}>
+        <h3>UserAvatar</h3>
+        <div className={styles.grid}>
+          <div className={styles.avatarDemo}>
+            <UserAvatar name="John" />
+            <span>John → J</span>
+          </div>
+          <div className={styles.avatarDemo}>
+            <UserAvatar name="alice" />
+            <span>alice → A</span>
+          </div>
+          <div className={styles.avatarDemo}>
+            <UserAvatar name="JohnDoe" />
+            <span>JohnDoe → JD</span>
+          </div>
+          <div className={styles.avatarDemo}>
+            <UserAvatar name="MaryJane" />
+            <span>MaryJane → MJ</span>
           </div>
         </div>
       </section>

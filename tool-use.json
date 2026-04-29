@@ -1,0 +1,41 @@
+{
+  "session_id": "02ae493b-905c-4f56-994f-8ecbfdf1edae",
+  "transcript_path": "/Users/divymbohra/.claude/projects/-Users-divymbohra-Claude-Code-Masterclass-starter-project/02ae493b-905c-4f56-994f-8ecbfdf1edae.jsonl",
+  "cwd": "/Users/divymbohra/Claude-Code-Masterclass-starter-project",
+  "permission_mode": "default",
+  "hook_event_name": "PostToolUse",
+  "tool_name": "Edit",
+  "tool_input": {
+    "file_path": "/Users/divymbohra/Claude-Code-Masterclass-starter-project/app/(public)/page.tsx",
+    "old_string": "<div>Mini missions. Maximum mayhem</div>",
+    "new_string": "<div>Mini heists. Major chaos.</div>",
+    "replace_all": false
+  },
+  "tool_response": {
+    "filePath": "/Users/divymbohra/Claude-Code-Masterclass-starter-project/app/(public)/page.tsx",
+    "oldString": "<div>Mini missions. Maximum mayhem</div>",
+    "newString": "<div>Mini heists. Major chaos.</div>",
+    "originalFile": "// this page should be used only as a splash page to decide where a user should be navigated to\n// when logged in --> to /heists\n// when not logged in --> to /login\n\nimport { Clock8 } from \"lucide-react\";\n\nexport default function Home() {\n  return (\n    <div className=\"center-content\">\n<div className=\"page-content\">\n  <h1>\n    P<Clock8 className=\"logo\" strokeWidth={2.75} />\n    cket Heist\n  </h1>\n  <div>Mini missions. Maximum mayhem</div>\n  <div className=\"intro-text\">\n    <p className=\"tagline\">Small pranks. Big chaos.</p>\n    <p>\n      Welcome to Pocket Heist — your go-to playground for crafting playful\n      office pranks and bite-sized challenges. Create missions, assign\n      them to your crew, and watch the chaos unfold.\n    </p>\n    <p>Ready to stir up some trouble? Your first heist awaits.</p>\n  </div>\n</div>\n</div>\n  );\n}\n",
+    "structuredPatch": [
+      {
+        "oldStart": 12,
+        "oldLines": 7,
+        "newStart": 12,
+        "newLines": 7,
+        "lines": [
+          "     P<Clock8 className=\"logo\" strokeWidth={2.75} />",
+          "     cket Heist",
+          "   </h1>",
+          "-  <div>Mini missions. Maximum mayhem</div>",
+          "+  <div>Mini heists. Major chaos.</div>",
+          "   <div className=\"intro-text\">",
+          "     <p className=\"tagline\">Small pranks. Big chaos.</p>",
+          "     <p>"
+        ]
+      }
+    ],
+    "userModified": false,
+    "replaceAll": false
+  },
+  "tool_use_id": "call_86415527e6704a7bb9e4c863"
+}
